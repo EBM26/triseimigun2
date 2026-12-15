@@ -148,6 +148,13 @@
   .why h3 { font-size: 1.25rem; font-weight: 600; color: #fff; }
   .why p { margin: .3rem 0 0; color: var(--muted); }
 
+  .faq-teaser { background: var(--navy-2); border-top: 1px solid var(--line); }
+  .faq-list { list-style: none; margin: 2rem 0 2rem; padding: 0; border-top: 1px solid var(--line); }
+  .faq-list li { border-bottom: 1px solid var(--line); }
+  .faq-list a { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem .2rem; text-decoration: none; color: #fff; font-weight: 600; }
+  .faq-list a::after { content: "\2190"; color: var(--gold); flex: none; }
+  .faq-list a:hover { color: var(--gold); }
+
   .contact { background: linear-gradient(var(--navy-2), var(--navy)); border-top: 1px solid var(--line); }
   .people { margin-top: 2.5rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
   .person { border: 1px solid var(--line); border-radius: 14px; padding: 1.8rem; background: rgba(255,255,255,.03); }
@@ -159,6 +166,8 @@
   footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
   footer .brand { color: #fff; font-size: 1.05rem; }
   footer .brand svg { width: 26px; height: 30px; }
+  .foot-links a { text-decoration: none; color: var(--silver); }
+  .foot-links a:hover { color: var(--gold); }
 
   .callbar { display: none; }
 
@@ -218,6 +227,7 @@
     <nav class="nav" aria-label="ראשי">
       <a class="hide-m" href="#services">שירותים</a>
       <a class="hide-m" href="#why">למה אנחנו</a>
+      <a class="hide-m" href="/faqs/">שאלות נפוצות</a>
       <a class="btn btn-gold btn-sm" href="#contact">צרו קשר</a>
     </nav>
   </div>
@@ -342,6 +352,15 @@
     </div>
   </section>
 
+  <section class="block faq-teaser" id="faq">
+    <div class="wrap">
+      <h2 class="gold-text">שאלות נפוצות</h2>
+      <p class="intro">תשובות קצרות לשאלות שנשאלות הכי הרבה על תריסים.</p>
+      <ul class="faq-list"><li><a href="/faq/electric-shutter-cost/">כמה עולה תריס חשמלי</a></li><li><a href="/faq/how-to-fix-a-roller-shutter/">איך מתקנים תריס גלילה</a></li><li><a href="/faq/shutter-installation-beer-sheva/">איך מתקינים תריסים בבאר שבע?</a></li><li><a href="/faq/shutter-repair-beer-sheva/">איפה מתקנים תריסים בבאר שבע?</a></li><li><a href="/faq/repair-or-replace-old-shutters/">אפשר לתקן תריסים ישנים או שעדיף להחליף?</a></li><li><a href="/faq/shutter-installation-price-factors/">מה משפיע על מחיר התקנת תריסים?</a></li></ul>
+      <a class="btn btn-line" href="/faqs/">לכל השאלות הנפוצות</a>
+    </div>
+  </section>
+
   <section class="block contact" id="contact">
     <div class="wrap">
       <h2 class="gold-text">צריכים תריס? התקשרו עכשיו</h2>
@@ -372,6 +391,7 @@
 <footer>
   <div class="wrap">
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#shield-mark"/></svg> תריסי מיגון ואבטחה</a>
+    <nav class="foot-links" aria-label="תחתית"><a href="/faqs/">שאלות נפוצות</a></nav>
     <span>באר שבע ובכל הארץ. חברה שומרת שבת.</span>
   </div>
 </footer>
