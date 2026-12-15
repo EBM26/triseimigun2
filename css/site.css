@@ -1,7 +1,7 @@
 /* Shared styles for inner pages (FAQ hub and FAQ answers) */
 :root {
   --navy: #0A1A33; --navy-2: #0D2144; --navy-3: #071329;
-  --gold: #D8B56B; --silver: #C8D0DA; --text: #D3DBE8; --muted: #AAB6C9;
+  --gold: #D8B56B; --silver: #C8D0DA; --text: #FFFFFF; --muted: #FFFFFF;
   --line: rgba(216,181,107,.28);
   --gold-grad: linear-gradient(180deg, #F6E2A8 0%, #D8B56B 52%, #B58A3A 100%);
 }
